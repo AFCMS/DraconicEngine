@@ -68,7 +68,7 @@ jobs:
           clang-scan-deps --version
 
       - name: Cache Build Artifacts
-        uses: hendrikmuhs/ccache-action@v1.2.27
+        uses: hendrikmuhs/ccache-action@v1.2.28
         with:
           key: ${{ runner.os }}-${{ matrix.arch }}-ccache-${{ hashFiles('**/CMakeLists.txt', '**/*.cmake') }}
           restore-keys: |

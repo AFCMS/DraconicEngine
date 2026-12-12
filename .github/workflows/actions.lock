@@ -7,12 +7,12 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/upload-artifact@v7.0.2'
         - 'egor-tensin/setup-clang@v2.3.3'
-        - 'hendrikmuhs/ccache-action@v1.2.27'
+        - 'hendrikmuhs/ccache-action@v1.2.28'
     '.github/workflows/windows_build.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/upload-artifact@v7.0.2'
         - 'egor-tensin/setup-clang@v2.3.3'
-        - 'hendrikmuhs/ccache-action@v1.2.27'
+        - 'hendrikmuhs/ccache-action@v1.2.28'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -29,8 +29,8 @@ dependencies:
         commit: 'sha1-c806e5e95b4f097c34622c07201b4aac45d8c897'
         owner_id: 355889
         repo_id: 324266662
-    'hendrikmuhs/ccache-action@v1.2.27':
-        ref: 'v1.2.27'
-        commit: 'sha1-c8eb9d11a6190c4bad1cf7dbe822b648672895ae'
+    'hendrikmuhs/ccache-action@v1.2.28':
+        ref: 'v1.2.28'
+        commit: 'sha1-d13549f86cd58e3d99fb3f66158fef93990948af'
         owner_id: 7126422
         repo_id: 319035161
